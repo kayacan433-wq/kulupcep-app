@@ -1,0 +1,29 @@
+<!--
+  Kulüp Cep uygulama ikonu.
+
+  Şekil uydurma değil: gerçek FIBA yarım saha geometrisinden (src/lib/court.ts)
+  ölçeklendi. Görünen içerik dip çizgisi (y=0) ile üç sayı yayının tepesi
+  (y=8.325 m) arası, yatayda köşe çizgileri arası (x=0.9–14.1 m).
+  Ölçek 27.88 px/m, içerik 512×512 tuvalin ortasına yerleşti — maskable
+  ikonun güvenli alanında (iç %80) kalır.
+
+  Serbest atış çemberi bilinçli olarak çizilmedi: 192 px'te boyayla üst üste
+  binip şekli okunmaz hale getiriyordu.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0B0E14"/>
+
+  <g fill="none" stroke="#C8F24F" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Boya: 4.90 m × 5.80 m -->
+    <path d="M 187.7 139.9 L 187.7 301.7 L 324.3 301.7 L 324.3 139.9"
+          stroke-width="14" opacity="0.45"/>
+
+    <!-- Üç sayı çizgisi: köşede düz (0.9 m içeride), sonra 6.75 m yarıçaplı yay -->
+    <path d="M 72.1 139.9 L 72.1 223.3 A 188.2 188.2 0 0 0 439.9 223.3 L 439.9 139.9"
+          stroke-width="20"/>
+
+    <!-- Panya (1.80 m) ve çember -->
+    <path d="M 230.9 173.4 L 281.1 173.4" stroke-width="16"/>
+    <circle cx="256" cy="187" r="9.5" stroke-width="12"/>
+  </g>
+</svg>
