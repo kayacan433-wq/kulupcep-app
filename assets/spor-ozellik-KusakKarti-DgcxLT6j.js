@@ -1,1 +1,0 @@
-import{n as e,r as t,t as n}from"./spor-ozellik-KusakKarti-D-Ig7Uah.js";export{n as KusakKarti,e as KusakSheet,t as UygunlukSatiri};

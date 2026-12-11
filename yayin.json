@@ -1,10 +1,10 @@
 {
   "hedef": "app",
   "alan": "app.kulupcep.com",
-  "kaynak_commit": "316082008fa9a76fbf49b0990c2652f067146088",
-  "kaynak_dal": "coklu-spor",
+  "kaynak_commit": "ce6274821b5fdc358e16a8befbfe1b42b668b8ed",
+  "kaynak_dal": "main",
   "kirli": false,
-  "derleme_zamani": "2026-12-11T10:59:25.916Z",
+  "derleme_zamani": "2026-12-11T14:18:10.861Z",
   "supabase_host": "vacclpalhraqrndlgjeh.supabase.co",
-  "kimlik": "app-316082008f-20261211105925"
+  "kimlik": "app-ce6274821b-20261211141810"
 }
