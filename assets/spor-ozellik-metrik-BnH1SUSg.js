@@ -1,0 +1,1 @@
+function e(e,t){let n=e=>{let n=0;for(let r in e)n+=(e[r]??0)*(t[r]??0);return n},r=n(e.pay),i=e.payda?n(e.payda):1;return i===0?null:e.unit===`%`?r/i*100:r/i}export{e as t};

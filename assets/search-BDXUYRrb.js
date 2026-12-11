@@ -1,0 +1,1 @@
+function e(e){return e.toLocaleLowerCase(`tr`).replace(/ı/g,`i`).normalize(`NFD`).replace(/[̀-ͯ]/g,``).trim()}export{e as t};
