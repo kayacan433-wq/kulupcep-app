@@ -1,1 +1,0 @@
-import{a as e,i as t,n,o as r,r as i,t as a}from"./spor-ozellik-SporAnalizi-2AaNf263.js";export{a as MacSonucu,i as cogulTerim,n as default,t as kpiOrnekleri,e as olcuMetni,r as useOndalik};

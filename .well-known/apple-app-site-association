@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9BHDCG64CC.com.tacto.app"],
+        "components": [
+          { "/": "/davet" },
+          { "/": "/davet/" },
+          { "/": "/odeme/sonuc" }
+        ]
+      }
+    ]
+  }
+}
