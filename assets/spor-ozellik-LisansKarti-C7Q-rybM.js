@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./spor-ozellik-LisansKarti-CiR0NpS1.js";export{n as LisansKarti,e as LisansSheet,t as NakavtUyarisi};
