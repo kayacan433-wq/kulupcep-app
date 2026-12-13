@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tacto.app",
+      "sha256_cert_fingerprints": [
+        "CD:EA:6A:C8:39:06:16:3A:32:1E:89:C3:80:81:6D:9A:F2:80:9C:D1:DE:39:1E:6E:A9:D5:DD:C4:5E:03:43:F3"
+      ]
+    }
+  }
+]
