@@ -1,1 +1,0 @@
-import{n as e,t}from"./Reports-DU4KXlg8.js";export{t as Raporlar,e as default};
