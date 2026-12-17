@@ -1,1 +1,0 @@
-import{a as e,i as t,n,r,t as i}from"./spor-ozellik-TartiKarti-DAu9Rs6c.js";export{i as SikletSheet,n as TartiKarti,r as TartiSheet,t as tartiOzeti,e as useTartiOzeti};
