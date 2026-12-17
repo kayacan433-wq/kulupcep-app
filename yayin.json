@@ -1,10 +1,10 @@
 {
   "hedef": "app",
   "alan": "app.kulupcep.com",
-  "kaynak_commit": "b0c44d85fd54d065183c8c2b0532cdf7b782c766",
+  "kaynak_commit": "4a979cf375d1c11e509561ccaa97f8e08e944ffb",
   "kaynak_dal": "main",
   "kirli": false,
-  "derleme_zamani": "2026-12-17T14:58:16.433Z",
+  "derleme_zamani": "2026-12-17T16:23:51.687Z",
   "supabase_host": "vacclpalhraqrndlgjeh.supabase.co",
-  "kimlik": "app-b0c44d85fd-20261217145816"
+  "kimlik": "app-4a979cf375-20261217162351"
 }
