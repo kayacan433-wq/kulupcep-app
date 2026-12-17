@@ -1,1 +1,0 @@
-import{a as e,c as t,d as n,f as r,i,l as a,n as o,o as s,r as c,s as l,t as u,u as d}from"./Sohbetler-CG0jRsLP.js";export{u as CevrimdisiDurum,o as KotuyeKullanimSatiri,c as ROL_ETIKETI,i as SohbetIkonu,e as SohbetKurallariMetni,s as SohbetSimgesi,l as default,t as geriDon,a as kisiAciklamasi,d as kurallarKabul,n as uygulamaRealtime,r as zamanMetni};
